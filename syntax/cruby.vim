@@ -90,7 +90,6 @@ syn match   crubyConstant "\<rb_e\(Exception\|\(Standard\|Arg\|EOF\|Index\|Key\|
 syn match   crubyConstant "\<RUBY_\(Qfalse\|Qtrue\|Qnil\|Qundef\|IMMEDIATE_MASK\|FIXNUM_FLAG\|FLONUM_\(MASK\|FLAG\)\|SYMBOL_FLAG\|SPECIAL_SHIFT\)\>"
 syn match   crubyConstant "\<rb_std\(in\|out\|err\)\>"
 
-syn match   crubyConstant "\<NEW_\(CREF\)\>"
 
 syn match   crubyConstant "\<ROBJECT_\(EMBED\(_LEN_MAX\)\?\)\>"
 syn match   crubyConstant "\<RMODULE_\(IS_\(OVERLAID\|REFINEMENT\)\|INCLUDED_INTO_REFINEMENT\)\>"
