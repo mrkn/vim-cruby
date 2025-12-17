@@ -66,7 +66,7 @@ syn match   crubyOperator "\<RARRAY_\(AREF\|LEN\|\(CONST_\)\?PTR\|LENINT\)\>"
 syn match   crubyOperator "\<RREGEXP_SRC\(_\(PTR\|LEN\|END\)\)\?\>"
 syn match   crubyOperator "\<RHASH_\(TBL\|ITER_LEV\|IFNONE\|SIZE\|EMPTY_P\)\>"
 syn match   crubyOperator "\<RSTRUCT_\(LEN\|PTR\|LENINT\)\>"
-syn match   crubyOperator "\<RBIGNUM_\(\(SET_\)\?SIGN\|LEN\(INT\)\?\|\(NEGATIVE\|POSITIVE\)_P\|DIGITS\)\>"
+syn keyword crubyOperator BIGNUM_SIGN BIGNUM_POSITIVE_P BIGNUM_NEGATIVE_P BIGNUM_SET_SIGN BIGNUM_NEGATE BIGNUM_LEN BIGNUM_LENINT BIGNUM_DIGITS BIGNUM_EMBED_P
 syn keyword crubyOperator RBASIC FLONUM_P
 syn keyword crubyOperator ROBJECT RCLASS RMODULE RFLOAT RSTRING RARRAY RREGEXP RHASH RSTRUCT RBIGNUM R_CAST RDATA RTYPEDDATA RFILE RRATIONAL RCOMPLEX
 syn keyword crubyOperator Data_Wrap_Struct Data_Make_Struct Data_Get_Struct
