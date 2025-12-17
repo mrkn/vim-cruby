@@ -91,7 +91,7 @@ syn match   crubyConstant "\<RUBY_\(Qfalse\|Qtrue\|Qnil\|Qundef\|IMMEDIATE_MASK\
 syn match   crubyConstant "\<rb_std\(in\|out\|err\)\>"
 
 
-syn match   crubyConstant "\<ROBJECT_\(EMBED\(_LEN_MAX\)\?\)\>"
+syn keyword crubyConstant ROBJECT ROBJECT_EMBED_LEN_MAX ROBJECT_HEAP ROBJECT_FIELDS ROBJECT_FIELDS_CAPACITY
 syn match   crubyConstant "\<RMODULE_\(IS_\(OVERLAID\|REFINEMENT\)\|INCLUDED_INTO_REFINEMENT\)\>"
 syn match   crubyConstant "\<RSTRING_\(EMBED_LEN_\(MAX\|MASK\|SHIFT\)\|NOEMBED\)\>"
 syn match   crubyConstant "\<RARRAY_\(EMBED_LEN_\(MAX\|MASK\|SHIFT\)\|EMBED_FLAG\|NOEMBED\)\>"
