@@ -80,7 +80,7 @@ syn keyword crubyOperator STRCASECMP STRNCASECMP STRTOUL
 syn match   crubyConstant "\<SIZEOF_\(INT\|LONG\|LONG_LONG\|OFF_T\|SIZE_T\|PTRDIFF_T\|TIME_T\|VOIDP\|VALUE\)\>"
 syn match   crubyConstant "\<PRI_\(INT\|LONG\|LL\|PTRDIFF\|SIZE\|TIMET\|VALUE\)_PREFIX\>"
 syn match   crubyConstant "\<PRI[douxXis]\(PTR\(DIFF\)\?\|SIZE\|VALUE\)\>"
-syn match   crubyConstant "\<\(FIXNUM\|LONG_LONG\)_\(MAX\|MIN\)\>"
+syn keyword crubyConstant FIXNUM_MAX FIXNUM_MIN
 syn keyword crubyConstant Qtrue Qfalse Qnil Qundef TRUE FALSE
 syn keyword crubyConstant IMMEDIATE_MASK FIXNUM_FLAG SYMBOL_FLAG FLONUM_MASK FLONUM_FLAG ELTS_SHARED
 syn match   crubyConstant "\<FL_\(SINGLETON\|RESERVED[12]\|FINALIZE\|TAINT\|UNTRUSTED\|EXIVAR\|FREEZE\|USHIFT\|USER\([0-9]\|1[0-9]\)\)\>"
